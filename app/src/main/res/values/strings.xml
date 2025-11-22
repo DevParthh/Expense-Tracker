@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="title">Title</string>
+    <string name="amount">Amount</string>
+    <string name="type">Type</string>
+    <string name="category">Category</string>
+    <string name="date">Date</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="error_title_empty">Title cannot be empty</string>
+    <string name="error_amount_invalid">Amount must be a valid number</string>
+    <string name="statistics">Statistics</string>
+    <string name="top_spending">Top Spending</string>
+</resources>
